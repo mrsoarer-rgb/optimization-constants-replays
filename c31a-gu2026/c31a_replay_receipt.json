@@ -1,0 +1,170 @@
+{
+  "all_pass": true,
+  "ast_audit": [
+    0,
+    0,
+    0
+  ],
+  "claim": "gamma_2 <= (2*log(2z) + 2^-26 * Delta) / log(lambda) < 0.82196291938286845",
+  "constant": "C_31a",
+  "cross_check": {
+    "cross_ok": true,
+    "delta_combined_width_ub": "0.000000000000000000000000000005",
+    "delta_series_vs_direct_kl_overlap": true,
+    "gamma_combined_width_ub": "0.000000000000000000000000000001",
+    "gamma_route_a_vs_route_b_overlap": true
+  },
+  "elapsed_ms": 3691,
+  "proof_doc_basename": "PROOF_gu.md",
+  "proof_doc_sha256": "157e51a7b428609afd2195619f5c70e02102aac133986cdee9f75551e82050d0",
+  "red_controls": {
+    "rc1_tighten_target_below_true": true,
+    "rc2_bump_lambda_degrades_bound": true,
+    "rc3_too_many_neg_steps_jmax10": true,
+    "rc4_corrupt_c0_bound": true,
+    "rc5_corrupt_sec6_table_entry": true,
+    "rc6_drop_gain_baseline_fails": true
+  },
+  "red_controls_rejected": "6/6",
+  "reference": "Gu2026",
+  "route_a": {
+    "Z_enclosures": {
+      "Z(0)": {
+        "paper_N15_hi": "-0.00864382392262",
+        "paper_N15_lo": "-0.00864538640487",
+        "tight_N30_hi": "-0.00864475073321",
+        "tight_N30_lo": "-0.00864475073403"
+      },
+      "Z(1)": {
+        "paper_N15_hi": "-0.02216529200890",
+        "paper_N15_lo": "-0.02216702864087",
+        "tight_N30_hi": "-0.02216629102233",
+        "tight_N30_lo": "-0.02216629102325"
+      },
+      "Z(2)": {
+        "paper_N15_hi": "0.01536819877262",
+        "paper_N15_lo": "0.01536626858071",
+        "tight_N30_hi": "0.01536711980348",
+        "tight_N30_lo": "0.01536711980245"
+      }
+    },
+    "checks": {
+      "H_pos": true,
+      "delta_pos": true,
+      "eq11_Z0": true,
+      "eq11_Z1": true,
+      "eq11_Z2_pos": true,
+      "eq12_all_m0_7_nonneg": true,
+      "eq12_regroup_exact_2d": true,
+      "eq9_exact_identity_t0_16": true,
+      "f_sign_change": true,
+      "g0_sec6": true,
+      "g1_sec6": true,
+      "g2_sec6": true,
+      "g3_gt_g2": true,
+      "g3_sec6": true,
+      "lam_in_0_1": true,
+      "q_bounds_sec6": true,
+      "r_bounds_sec6": true,
+      "sec5_step_ratios": true,
+      "sec6_delta_bracket": true,
+      "sec6_gamma_bracket": true,
+      "sec6_table_B0_exact": true,
+      "sec6_table_C0_exact": true,
+      "sec7_eq15_bracket": true,
+      "target_ub_certified": true,
+      "theta_bounds_sec6": true,
+      "theta_in_0_1": true,
+      "z_in_0_half": true,
+      "z_lt_2r": true,
+      "z_lt_r_lt_half": true
+    },
+    "eq12_rows": [
+      {
+        "ceil_1000_C0": 13,
+        "floor_1000_B0": 16,
+        "m": 0,
+        "margin_lo": "0.0038414564"
+      },
+      {
+        "ceil_1000_C0": 35,
+        "floor_1000_B0": 54,
+        "m": 1,
+        "margin_lo": "0.0208333400"
+      },
+      {
+        "ceil_1000_C0": 92,
+        "floor_1000_B0": 171,
+        "m": 2,
+        "margin_lo": "0.0796193152"
+      },
+      {
+        "ceil_1000_C0": 146,
+        "floor_1000_B0": 347,
+        "m": 3,
+        "margin_lo": "0.2013195713"
+      },
+      {
+        "ceil_1000_C0": 227,
+        "floor_1000_B0": 574,
+        "m": 4,
+        "margin_lo": "0.3479750165"
+      },
+      {
+        "ceil_1000_C0": 335,
+        "floor_1000_B0": 848,
+        "m": 5,
+        "margin_lo": "0.5148979649"
+      },
+      {
+        "ceil_1000_C0": 446,
+        "floor_1000_B0": 1171,
+        "m": 6,
+        "margin_lo": "0.7262013727"
+      },
+      {
+        "ceil_1000_C0": 445,
+        "floor_1000_B0": 1543,
+        "m": 7,
+        "margin_lo": "1.0991824095"
+      }
+    ],
+    "ok": true,
+    "params": {
+      "H": "1.184307374290859614",
+      "q": "0.793135778349858794",
+      "r": "0.449859922776819368",
+      "theta": "0.407410274610863278",
+      "v_star": "0.584563515882855832"
+    },
+    "sec6_D30_K26": {
+      "delta_hi": "0.001101294918273084",
+      "delta_lo": "0.001101294918228735",
+      "gamma_hi": "0.82196291938286844530",
+      "gamma_lo": "0.82196291938286844529"
+    },
+    "sharp_D70_K45": {
+      "baseline_hi": "0.8219629194028559608247788483",
+      "baseline_lo": "0.8219629194028559608247788482",
+      "delta_hi": "0.0011012949182504588927662680",
+      "delta_lo": "0.0011012949182504588927662679",
+      "gain_lo": "0.0000000000199875155322316601",
+      "gamma_hi": "0.8219629193828684452925471881",
+      "gamma_lo": "0.8219629193828684452925471880"
+    }
+  },
+  "route_b": {
+    "delta_kl_hi": "0.001101294918250458892767",
+    "delta_kl_lo": "0.001101294918250458892766",
+    "gamma_hi": "0.821962919382868445292548",
+    "gamma_lo": "0.821962919382868445292547",
+    "log2_iv": [
+      "0.693147180559945309417232",
+      "0.693147180559945309417233"
+    ],
+    "ok": true
+  },
+  "scope_note": "Independently verifies all rational parameters, eq. (9)/(11)/(12) redistribution inequalities, Section 6 table entries, KL-divergence identity Delta = sum P_t log(P_t/Q_t), and final bound < 0.82196291938286845 via two independent zero-float routes. Inherits Tomar [Tom2026]'s h=13 automaton certificate A_z v <= lambda v at z=223/625, lambda=8116075413730513074/2^64 and the analytic covering/max-flow proof in PROOF.md.",
+  "upstream_commit": "FireflySentinel/optimization-constants-llm-experiment@87ea4fb29209436e83dd5d7871986fc6a3696d9f",
+  "verifier_basename": "replay_c31a_gu2026.py"
+}

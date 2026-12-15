@@ -1,0 +1,78 @@
+{
+  "verified": true,
+  "constant": "C_20c",
+  "target_ref": "[Iqb2026r]",
+  "K_atoms": 5,
+  "U_max": 2029,
+  "grid_intervals": 96,
+  "I_ub_dec12": "2.813388248670",
+  "C_buser_exact_ub_dec12": "2.519471589907",
+  "C_thm1_exact_ub_dec12": "2.546479089478",
+  "tail_phi_lb_dec12": "1.000001819043",
+  "route_a_secant": {
+    "min_phi_lb_dec12": "1.000000338283",
+    "worst_interval_idx": 70,
+    "worst_interval": [
+      "522/1",
+      "534/1"
+    ]
+  },
+  "route_b_grid_free_monotone": {
+    "leaves_certified": 4968,
+    "min_phi_lb": "1.000000032504",
+    "elapsed_sec": 0.56
+  },
+  "headlines_verified": {
+    "C_buser_lt_2.5195": true,
+    "C_thm1_lt_2.5465": true,
+    "C_20c_BK2026_lt_7.9365": true,
+    "C_20c_Du2026_lt_6.1085": true,
+    "C_20c_KLS14_lt_5.8989": true,
+    "C_20c_thm1_KLS14_lt_5.9304": true
+  },
+  "elapsed_sec": 0.568,
+  "cert_file": "cert_20c_buser.json",
+  "cert_sha256": "e3a4073feba93ed3a95d84fa253ffbaf374e6d657d703d78c1aba2d6c4fce547",
+  "self_ast_audit": {
+    "floats": 0,
+    "float_calls": 0,
+    "true_divs": 0
+  },
+  "red_controls": [
+    {
+      "control": "tighten_C_buser_below_true",
+      "rejected": true,
+      "reason": "Claimed C_buser_ub_rat = 25194/10000 FAILED: val >= bound"
+    },
+    {
+      "control": "tighten_C20c_KLS14_below_true",
+      "rejected": true,
+      "reason": "Claimed C_20c_KLS14_ub_rat = 58988/10000 FAILED: val^2 >= bound^2"
+    },
+    {
+      "control": "shrink_w0_violating_phi_ge_1",
+      "rejected": true,
+      "reason": "Infinite tail u >= 2029 FAILED: tail_lb/scale = 0.998901030108 <= 1"
+    },
+    {
+      "control": "break_grid_start_gap",
+      "rejected": true,
+      "reason": "Grid does not start at 1: (2, 1)"
+    },
+    {
+      "control": "tamper_sqrt_a_witness",
+      "rejected": true,
+      "reason": "sqrt_a_ub_fp witness failed exact squaring check!"
+    },
+    {
+      "control": "truncate_U_max_tail_fail",
+      "rejected": true,
+      "reason": "Infinite tail u >= 100 FAILED: tail_lb/scale = 0.285548283088 <= 1"
+    },
+    {
+      "control": "shrink_atom_c1_interior_fail",
+      "rejected": true,
+      "reason": "Route A interval j=0 [1/1, 5/2] FAILED: lb=0.996937759353 <= 1"
+    }
+  ]
+}

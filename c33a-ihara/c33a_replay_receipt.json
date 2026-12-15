@@ -1,0 +1,79 @@
+{
+  "verified": true,
+  "constant": "C_33a",
+  "self_ast_audit": {
+    "floats": 0,
+    "float_calls": 0,
+    "true_divs": 0
+  },
+  "feng_candidate_sha256": "6d91f9bb538aa46592df4eaf640119274917bf7ec0cdba5259531173b48feaea",
+  "iqb2026m": {
+    "verified": true,
+    "target_ref": "[Iqb2026m]",
+    "g_k": 330,
+    "T_k": 192,
+    "conductor_histogram": {
+      "2P3+2P4": 3,
+      "4P3+0P4": 1,
+      "4P3+2P4": 27
+    },
+    "identity_u2_plus_xw2_eq_w": true,
+    "v_omega_Q3M": 0,
+    "v_omega_Q4M": 0,
+    "vanish_places_M": {
+      "deg5": 5,
+      "deg10": 1
+    },
+    "lifted_deg10_places_k": 28,
+    "d_rank": 84,
+    "A_quad": 1762,
+    "tau": "21/881",
+    "P_G_tau": "-1/881",
+    "bound_exact": "49152/154187",
+    "bound_dec15": "0.318781739057118",
+    "elapsed_sec": 0.092
+  },
+  "feng2026_33a": {
+    "verified": true,
+    "target_ref": "[Feng2026-33a]",
+    "C_val": 5475,
+    "d_rank": 81,
+    "A_quad": 1637,
+    "P_G_tau": "-13/6548",
+    "bound_exact": "1572864/4949243",
+    "bound_dec15": "0.317798903791953",
+    "elapsed_sec": 0.0
+  },
+  "red_controls": [
+    {
+      "control": "iqb_flip_1bit_w",
+      "rejected": true,
+      "reason": "Exact characteristic-2 identity u^2 + x*w^2 == w FAILED in M!"
+    },
+    {
+      "control": "iqb_flip_1bit_u",
+      "rejected": true,
+      "reason": "Exact characteristic-2 identity u^2 + x*w^2 == w FAILED in M!"
+    },
+    {
+      "control": "iqb_bad_tau",
+      "rejected": true,
+      "reason": "Golod-Shafarevich failed: P_G(1/10) = 511/50 >= 0"
+    },
+    {
+      "control": "feng_flip_root_z0",
+      "rejected": true,
+      "reason": "Artin-Schreier root z[0] failed: 5216 != 258"
+    },
+    {
+      "control": "feng_drop_deg13_place",
+      "rejected": true,
+      "reason": "Expected 1 degree-13 place in conductor"
+    },
+    {
+      "control": "feng_reducible_modulus",
+      "rejected": true,
+      "reason": "Invalid or reducible degree-13 modulus"
+    }
+  ]
+}

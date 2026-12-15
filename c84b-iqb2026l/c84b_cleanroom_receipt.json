@@ -1,0 +1,178 @@
+{
+  "arithmetic_bits": 320,
+  "ast_zero_float_audit": {
+    "banned_imports": [],
+    "div_ops": 0,
+    "float_consts": 0,
+    "float_names": 0,
+    "ok": true
+  },
+  "euler_gamma_bracket": [
+    "0.5772156649015328606065120",
+    "0.5772156649015328606065121"
+  ],
+  "iqb2026d_result": {
+    "C_84b_ub": [
+      "1.948276452321",
+      "1.948276452322"
+    ],
+    "LP_budget_B": [
+      "1.322929232677797",
+      "1.322929232677798"
+    ],
+    "R0_ub": [
+      "16.6315047653",
+      "16.6315047654"
+    ],
+    "R_b": [
+      "17.286223996361930",
+      "17.286223996361931"
+    ],
+    "alpha_R_prime": [
+      "2.054119955935411",
+      "2.054119955935412"
+    ],
+    "b": "29/500",
+    "eta": "1/4000",
+    "h_b": [
+      "4.541733127549047",
+      "4.541733127549048"
+    ],
+    "label": "Iqb2026d_HMR2021",
+    "lambda": "543/10000",
+    "log_g0": [
+      "1.730434295450919",
+      "1.730434295450920"
+    ],
+    "log_hR_ub": [
+      "2.811298774098",
+      "2.811298774099"
+    ],
+    "poisson_Lambda0_lb": [
+      "20.79161228",
+      "20.79161229"
+    ],
+    "prime_powers_monotone_checked": 1280,
+    "rd_ub": "4287831/5000",
+    "saving_c_lb": [
+      "0.051723547678",
+      "0.051723547679"
+    ],
+    "strict_pass": true,
+    "tail_threshold": [
+      "0.054297668685",
+      "0.054297668686"
+    ],
+    "target_ub": "48707/25000"
+  },
+  "iqb2026l_result": {
+    "C_84b_ub": [
+      "1.945724277050",
+      "1.945724277051"
+    ],
+    "LP_budget_B": [
+      "1.269492760933786",
+      "1.269492760933787"
+    ],
+    "R0_ub": [
+      "15.7204231085",
+      "15.7204231086"
+    ],
+    "R_b": [
+      "16.712961818137271",
+      "16.712961818137272"
+    ],
+    "alpha_R_prime": [
+      "2.054119955935411",
+      "2.054119955935412"
+    ],
+    "b": "3/50",
+    "eta": "1/3000",
+    "h_b": [
+      "4.507917152331970",
+      "4.507917152331971"
+    ],
+    "label": "Iqb2026l_C87a_tower",
+    "lambda": "543/10000",
+    "log_g0": [
+      "1.752956390393551",
+      "1.752956390393552"
+    ],
+    "log_hR_ub": [
+      "2.754960701938",
+      "2.754960701939"
+    ],
+    "poisson_Lambda0_lb": [
+      "17.78961049",
+      "17.78961050"
+    ],
+    "prime_powers_monotone_checked": 1280,
+    "rd_ub": "192660789/250000",
+    "saving_c_lb": [
+      "0.054275722949",
+      "0.054275722950"
+    ],
+    "strict_pass": true,
+    "tail_threshold": [
+      "0.054297668685",
+      "0.054297668686"
+    ],
+    "target_ub": "194573/100000"
+  },
+  "negative_controls": [
+    {
+      "control": "NC1_lambda_below_tail_threshold",
+      "reason": "TAIL_THRESHOLD_FAIL (nc1): thresh=('0.054297668685', '0.054297668686') >= lam",
+      "rejected": true
+    },
+    {
+      "control": "NC2_tightened_1_94572",
+      "reason": "BOUND_TARGET_FAIL (nc2): C_84b_ub=('1.945724277050774', '1.945724277050775') >= target",
+      "rejected": true
+    },
+    {
+      "control": "NC3_tightened_1_94827",
+      "reason": "BOUND_TARGET_FAIL (nc3): C_84b_ub=('1.948276452321132', '1.948276452321133') >= target",
+      "rejected": true
+    },
+    {
+      "control": "NC4_poisson_margin_too_small",
+      "reason": "POISSON_LAMBDA0_FAIL (nc4): Lambda_0=('0.53317085', '0.53317086') <= 4",
+      "rejected": true
+    },
+    {
+      "control": "NC5_tampered_g_hmr",
+      "reason": "FHMR_REDUCIBLE_MOD_11: non-squarefree mod 11",
+      "rejected": true
+    },
+    {
+      "control": "NC6_proof_sha256_tamper",
+      "reason": "SHA256 mismatch: 9e56463105f2e391... != 6a5717deb5a5fa5f...",
+      "rejected": true
+    }
+  ],
+  "negative_controls_passed": 6,
+  "prime_splitting_audit": {
+    "active_prime_powers": 313,
+    "case_a_squarefree_count": 1220,
+    "f_hmr_irreducible_mod_11": true,
+    "non_squarefree_primes": [
+      2,
+      3,
+      7,
+      13,
+      29,
+      41,
+      97,
+      113,
+      3079
+    ],
+    "total_primes_lt_pmax": 1229
+  },
+  "target": "C_84b [Iqb2026d] (<= 1.94828*) and [Iqb2026l] (<= 1.94573*)",
+  "upstream_commit": "00d4e4acac99c86358b61959a5b7b0019b10a453",
+  "upstream_repo": "abdulrahimiqbal/verified-world-records",
+  "upstream_spec_file": "examples/sum_product_c84b/PROOF.md",
+  "upstream_spec_sha256": "6a5717deb5a5fa5f02ba5a350002f0514590adacc527933778d0fcf443333e1e",
+  "verifier_sha256": "6690f373720bbee9ee8fca0eb47d4f7b60640a6a3e4a234aa1172047d72e73f3"
+}

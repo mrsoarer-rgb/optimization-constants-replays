@@ -1,0 +1,110 @@
+{
+  "ast_zero_float_audit": {
+    "banned_imports": [],
+    "div_ops": 0,
+    "float_consts": 0,
+    "float_names": 0,
+    "ok": true
+  },
+  "data_bytes": 12711092,
+  "data_sha256": "f4d044da832be3dff4b86b73972ff231c7a8a740c6f9dcc766ddb155892bb748",
+  "data_source": "Zenodo 24686577 Brun_Constant_v1_Lean.zip :: verification/certificates/chaffin-twin-blocks.txt.xz",
+  "negative_controls": [
+    {
+      "control": "NC1_dropped_block_contiguity",
+      "reason": "CONTIGUITY_FAIL: line 1001 starts at 2342500000000000, expected 2340000000000000",
+      "rejected": true
+    },
+    {
+      "control": "NC2_corrupted_pair_count",
+      "reason": "A007508_MISMATCH at 10000000000000000: got 10304195697299, expected 10304195697298",
+      "rejected": true
+    },
+    {
+      "control": "NC3_corrupted_segment_moment",
+      "reason": "MOMENT_RANGE_FAIL (1e18_1e18): S=69828589446926337301737090511028225 outside [69828557302729806705780805646958592, 69828589446926337301737090511028224]",
+      "rejected": true
+    },
+    {
+      "control": "NC4_tightened_lb_1_84180169665639",
+      "reason": "certified floor 18418016966563875508813856 < tightened target 18418016966563900000000000",
+      "rejected": true
+    },
+    {
+      "control": "NC5_sha256_tamper",
+      "reason": "SHA256 mismatch: 2fc4447baa8d82c9... != f4d044da832be3df...",
+      "rejected": true
+    }
+  ],
+  "negative_controls_passed": 5,
+  "target": "C_81a [Gu2026] Lower Bound (Brun's constant B >= B(10^19) > 1.84180169665638*)",
+  "upstream_commit": "e0d28fe12260aabd03ae5b9250213e120a7ddb4f",
+  "upstream_repo": "FireflySentinel/optimization-constants-llm-experiment",
+  "verification": {
+    "E": 4782969,
+    "P": 799736446901266875,
+    "Q": 32589158477190044730,
+    "bounds": {
+      "nicely": {
+        "exact_k25": "18418016321746822959719139",
+        "right_end_14d": "1.84180160162937",
+        "right_end_spacing_14d": "1.84180160565919",
+        "segment_total_14d": "1.84180163217468"
+      },
+      "platt_trudgian": {
+        "exact_k25": "18417942121537932179078733",
+        "right_end_14d": "1.84179421208934",
+        "right_end_spacing_14d": "1.84179421209693",
+        "segment_total_14d": "1.84179421215379"
+      },
+      "sorenson_webster": {
+        "exact_k25": "18418016966563875508813856",
+        "right_end_14d": "1.84180169246278",
+        "right_end_spacing_14d": "1.84180169314287",
+        "segment_total_14d": "1.84180169665638",
+        "strictly_exceeds_1_84180169665638": true
+      }
+    },
+    "cumulative_pairs_1e19": 7237518093734545,
+    "segments": {
+      "1e16_2e16": {
+        "A": "10000000000000000",
+        "C": "20000000000000000",
+        "J": "28925415272947450905283",
+        "blocks": "36003",
+        "moment_in_block_bounds": "True",
+        "right_k25": "28925151755914460905301",
+        "right_sp_k25": "28925185253205139778770"
+      },
+      "1e17_1e17": {
+        "A": "100000000000000000",
+        "C": "100000000000000000",
+        "J": "37477579649326260252877",
+        "blocks": "360003",
+        "moment_in_block_bounds": "True",
+        "right_k25": "37477541111010693001623",
+        "right_sp_k25": "37477547409099051480861"
+      },
+      "1e18_1e18": {
+        "A": "1000000000000000000",
+        "C": "1000000000000000000",
+        "J": "33532692504549248560979",
+        "blocks": "3600004",
+        "moment_in_block_bounds": "True",
+        "right_k25": "33532689106818844926598",
+        "right_sp_k25": "33532689609609087551855"
+      },
+      "1e18_4e18": {
+        "A": "1000000000000000000",
+        "C": "4000000000000000000",
+        "J": "12912121537932179078733",
+        "blocks": "3600004",
+        "moment_in_block_bounds": "True",
+        "right_k25": "12912120893428426285428",
+        "right_sp_k25": "12912120969373831554304"
+      }
+    },
+    "total_blocks_verified": 4000075
+  },
+  "verifier_sha256": "5dde973ab13d04d697059a3bf36a09125939c7b0507687a94cddd248ff63ec7b"
+}

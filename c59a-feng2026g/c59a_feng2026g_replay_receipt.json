@@ -1,0 +1,45 @@
+{
+  "constant": "C_59a",
+  "direction": "upper",
+  "target_reference": "[Feng2026g]",
+  "target_commit": "9202eb38a0f6dd76b556b76de73bbee11bd30a94",
+  "certificate_file": "candidate.json",
+  "certificate_sha256": "d248776865d3339ce55f4e625ae6f4b5e63979cd0bc63b9f7f08882608fa2927",
+  "claimed_bound_exact": "151412639745493797410917097031586927863/500000000000000000000000000000000000000",
+  "claimed_bound_decimal": "0.302825279490987594821834194063173855726",
+  "strict_schur_radius_exact": "302825279490987594821834194063173855725999/1000000000000000000000000000000000000000000",
+  "degree": 94,
+  "unitarity_exact": true,
+  "ast_zero_float_audit": {
+    "float_literals": 0,
+    "banned_calls_or_div": 0,
+    "banned_imports": 0,
+    "clean": true
+  },
+  "route_a_herglotz": {
+    "terms": 4559,
+    "scale_digits": 90,
+    "margin_floor_sci": "+1.753588521710922e-39",
+    "margin_ceil_sci": "+1.753588521710922e-39",
+    "strictly_gt_1": true,
+    "elapsed_ms": 1884
+  },
+  "route_b_finite_schur_E1e50": {
+    "E_exp": 50,
+    "terms": 4560,
+    "scale_digits": 110,
+    "margin_floor_sci": "+3.496636214261339e-89",
+    "margin_ceil_sci": "+3.496636214261339e-89",
+    "strictly_gt_1": true,
+    "route_ab_lowdeg_exact_match": true,
+    "elapsed_ms": 3432
+  },
+  "red_controls": {
+    "red1_smaller_radius_route_a": true,
+    "red2_unitarity_tamper": true,
+    "red3_deg60_truncation": true,
+    "red4_smaller_radius_route_b": true
+  },
+  "elapsed_ms": 11364,
+  "status": "CERTIFIED_CLEAN_ROOM_REPLAY_PASS"
+}
