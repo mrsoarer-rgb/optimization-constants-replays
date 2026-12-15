@@ -1,0 +1,25 @@
+#version 450
+#extension GL_EXT_shader_explicit_arithmetic_types_int64 : require
+layout(local_size_x = 256) in;
+layout(std430, binding = 0) buffer DataBuf { uint a[]; };
+layout(std430, binding = 1) readonly buffer TwBuf { uint tw[]; };
+layout(push_constant) uniform PC {
+    uint halfL; uint s; uint logL; uint p;
+} pc;
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= pc.halfL) return;
+    uint half_len = 1u << pc.s;
+    uint j = idx & (half_len - 1u);
+    uint blk = idx >> pc.s;
+    uint u_idx = (blk << (pc.s + 1u)) + j;
+    uint v_idx = u_idx + half_len;
+    uint u = a[u_idx];
+    uint w = tw[j << (pc.logL - 1u - pc.s)];
+    uint v = uint((uint64_t(a[v_idx]) * uint64_t(w)) % uint64_t(pc.p));
+    uint sum = u + v;
+    if (sum >= pc.p) sum -= pc.p;
+    uint diff = (u >= v) ? (u - v) : (u + pc.p - v);
+    a[u_idx] = sum;
+    a[v_idx] = diff;
+}

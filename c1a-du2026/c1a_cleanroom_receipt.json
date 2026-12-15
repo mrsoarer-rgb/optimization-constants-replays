@@ -1,0 +1,143 @@
+{
+  "constant": "C_1a",
+  "target_reference": "[Du2026-1a]",
+  "upstream": {
+    "repo": "math-optimization-problems/c1a-sidon-autocorrelation",
+    "commit": "6e48666980fb0fd65c8fb5dd04ba21a119f833e5",
+    "witness_file": "upper-bound-exact/certificate/witness_c1a_N8388608.i64le.gz",
+    "witness_gz_sha256": "e49b06c92d66e8a4ee4345e004a09d910f6f7ee7f6f87cd09346c6dbd600e006",
+    "witness_raw_sha256": "1c88272318398e24016dc60c1210c8a731c698c2839d50fcbc67f7c2e3c6d53a",
+    "witness_raw_bytes": 67108864,
+    "author_verifier_code_read_or_run": false
+  },
+  "environment": {
+    "platform": "Linux",
+    "machine": "x86_64",
+    "python_version": "3.14.4"
+  },
+  "ast_zero_float_audit": {
+    "float_consts": 0,
+    "float_names": 0,
+    "div_ops": 0,
+    "banned_imports": [],
+    "pass": true
+  },
+  "engines": {
+    "engine1_c99_ntt": {
+      "engine": "c99_4prime_59bit_ntt_crt",
+      "N": 8388608,
+      "n_lags": 16777215,
+      "zeros": 400647,
+      "max_w": 18014398509481982,
+      "sum_S": "367588625116044119002",
+      "sum_S2": "135121397314703621300029342054950337476004",
+      "deciding_lag": 9384959,
+      "max_ck": "12102254763192348836874467757729634",
+      "tie_count": 1,
+      "p4_mismatches": 0,
+      "conservation_ok": true,
+      "direct_spots_checked": 10,
+      "direct_mismatches": 0,
+      "conv192_sha256": "b46ebe88df2018c50e7b609e74f72928c2510594e1a65790fd5caf6ca1e948c5",
+      "compile_cmd": [
+        "gcc",
+        "-O3",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fopenmp",
+        "c1a_ntt_engine.c"
+      ],
+      "source_sha256": "51acb01a082592998c525f0e4fa0e5aa075dec8cf753823a21f3d226784603ae",
+      "selftest_passed": true
+    },
+    "engine2_vulkan_gpu_ntt": {
+      "engine": "vulkan_gpu_6prime_31bit_ntt_crt",
+      "gpu_device": "AMD Radeon 8060S Graphics (RADV STRIX_HALO)",
+      "N": 8388608,
+      "n_lags": 16777215,
+      "zeros": 400647,
+      "max_w": 18014398509481982,
+      "sum_S": "367588625116044119002",
+      "sum_S2": "135121397314703621300029342054950337476004",
+      "deciding_lag": 9384959,
+      "max_ck": "12102254763192348836874467757729634",
+      "tie_count": 1,
+      "p6_mismatches": 0,
+      "conservation_ok": true,
+      "conv192_sha256": "b46ebe88df2018c50e7b609e74f72928c2510594e1a65790fd5caf6ca1e948c5",
+      "compile_cmd": [
+        "gcc",
+        "-O3",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "c1a_vulkan_ntt.c",
+        "-lvulkan"
+      ],
+      "source_sha256": "c0a676848c907666c56c8db0de6e5d1afcec1be81ac36519c6bb139e39da17a3"
+    },
+    "engine3_gmp_kronecker": {
+      "engine": "c99_gmp_kronecker_base2pow192",
+      "N": 8388608,
+      "n_lags": 16777215,
+      "zeros": 400647,
+      "max_w": 18014398509481982,
+      "sum_S": "367588625116044119002",
+      "sum_S2": "135121397314703621300029342054950337476004",
+      "deciding_lag": 9384959,
+      "max_ck": "12102254763192348836874467757729634",
+      "tie_count": 1,
+      "conservation_ok": true,
+      "conv192_sha256": "b46ebe88df2018c50e7b609e74f72928c2510594e1a65790fd5caf6ca1e948c5",
+      "compile_cmd": [
+        "gcc",
+        "-O3",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "c1a_gmp_kronecker.c",
+        "-lgmp"
+      ],
+      "source_sha256": "7aa06f4c7deb16af642aeba600f7a04a027f8e8579b77c8f1279b838361c3bb6"
+    }
+  },
+  "all_engines_conv192_sha256_identical": true,
+  "conv192_sha256": "b46ebe88df2018c50e7b609e74f72928c2510594e1a65790fd5caf6ca1e948c5",
+  "pure_python_direct_resum": {
+    "lag_peak": 9384959,
+    "ck_peak": "12102254763192348836874467757729634",
+    "ck_prev": "12102254763162151572303898147327529",
+    "ck_next": "12102254760947328206232175051855923",
+    "matches_engines": true
+  },
+  "exact_bound": {
+    "N": 8388608,
+    "sum_S": "367588625116044119002",
+    "max_ck": "12102254763192348836874467757729634",
+    "deciding_lag": 9384959,
+    "reduced_numerator": "2985913856604513029170466330242143223808",
+    "reduced_denominator": "1987079372275053254412196206690446139353",
+    "decimal_30_floor": "1.502664613334429117601844420771",
+    "decimal_30_ceil": "1.502664613334429117601844420772",
+    "strictly_below_headline_1_502664613334430": true,
+    "strictly_below_tight_1_5026646133344292": true,
+    "strictly_beats_Bal2026b": true,
+    "strictly_beats_Geb2026xir": true
+  },
+  "negative_controls": {
+    "nc1_tighten_target_rejected": true,
+    "nc2_negative_height_rejected": true,
+    "nc3_zero_mass_rejected": true,
+    "nc4_truncated_file_rejected": true,
+    "nc5_perturbed_weight_rejected": true,
+    "nc6_bitflip_sha256_rejected": true,
+    "all_rejected": true,
+    "passed_count": 6,
+    "total_count": 6
+  },
+  "verdict": "VERIFIED_EXACT_ZERO_FLOAT"
+}
