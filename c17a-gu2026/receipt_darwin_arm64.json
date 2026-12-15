@@ -1,0 +1,53 @@
+{
+  "L_soundness_audit": {
+    "all_L_ge_ln_bin_pass": true,
+    "all_L_ge_ln_dec_pass": true,
+    "cached_L_arguments_audited": 45312,
+    "min_L_slack_bin_2e_300": "2037035976334486086268445688409378161051468393665936250636140449354381299763",
+    "min_L_slack_dec_1e_90": "1000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "tail_bound_exact_pass": true
+  },
+  "bound_3p4270852_certified": true,
+  "bound_3p4271_certified": true,
+  "constant": "C_17a",
+  "diagonal": {
+    "A": "1268806313360277/1000000000000000",
+    "C": "447337555103101/1000000000000000",
+    "alpha_250": "767522478434761/1000000000000000",
+    "b": "16001/50000",
+    "c_star": "615855045157931/500000000000000",
+    "mu_max": "75256543030029/97242318744838",
+    "rows_count": 77,
+    "theta_250": "464187611881101/1000000000000000",
+    "total_weight_steps": 1743,
+    "w": "326559709331123/500000000000000"
+  },
+  "dual_engine_60d_exact_match": true,
+  "elapsed_ms": 9916,
+  "exp_c_star_60d_hi": "3.427085153177872435531134722617037055152071374556769276975535",
+  "exp_c_star_60d_lo": "3.427085153177872435531134722617037055152071374556769276975534",
+  "negative_controls": {
+    "RC1_overtight_target_3p4270851": "REFUSED: Target base 34270851/10000000 failed: L=False, dec=False, bin=False",
+    "RC2_unsound_biased_L": "REFUSED: Decimal engine caught L(1/2) < ln(1/2)",
+    "RC3_overtight_offdiag_bO": "REFUSED: From I to O failed: alpha=80000747792689/250000000000000 <= 3199/10000, theta=532974468739681/500000000000000 <= 533/500, L(1/xbar)=1064210861950809/1000000000000000 <= 533/500",
+    "RC4_overstepped_delta_eq311": "REFUSED: Eq (3.11a) violated: C'=8946751102062023700255565861/20000000000000000000000000000 < rhs=4641127134194675543412766640040736139201522309/10375000000000000000000000000000000000000000000",
+    "RC5_truncated_OI_25_intervals": "REFUSED: From O to I did not reach 13/50: ended at 103508246296243/500000000000000 after 25 steps"
+  },
+  "negative_controls_refused": 5,
+  "offdiag": {
+    "IO_L_inv_xbar": "1064210861950809/1000000000000000",
+    "IO_alpha": "80000747792689/250000000000000",
+    "IO_theta": "532974468739681/500000000000000",
+    "OI_interval_count": 26,
+    "OI_y_final": "13/50",
+    "mu_max": "73601965005993563/74486831638879887",
+    "mu_max_lt_1": true
+  },
+  "python_version": "3.9.6",
+  "reference": "[Gu2026]",
+  "runtime_arch": "arm64",
+  "runtime_os": "Darwin",
+  "spec_file": "diagonal_ramsey_bounds.tex",
+  "spec_sha256": "02984c0340eb82e51304a22a96f681a17ec9e4b18b0a6330ead7213385d39793",
+  "status": "CERTIFIED_PASS"
+}

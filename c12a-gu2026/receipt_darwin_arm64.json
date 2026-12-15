@@ -1,0 +1,46 @@
+{
+  "constant": "C_12a",
+  "dual_engine_exact_match": true,
+  "elapsed_ms": 7,
+  "exact_poly_integrals": {
+    "D0_10d": "2.9624936990",
+    "D0_frac": "475754447494549/160592560128000",
+    "Dm_10d": "0.3146195985",
+    "Dm_frac": "755718491962856159068641761987017/2402007044121767706624000000000000",
+    "Dp_10d": "0.7052838827",
+    "Dp_frac": "1823859029077296718338207853839398481671/2585992780800000000000000000000000000000"
+  },
+  "lower_0p66575_certified_given_B5": true,
+  "lower_bound_result": {
+    "I2_10d_lo": "0.0001288472",
+    "I3_10d_lo": "0.0001000767",
+    "J_term_10d_lo": "0.0000115798",
+    "added_10d_lo": "0.0001256984",
+    "beta_lb_10d_lo": "0.6657529784"
+  },
+  "negative_controls": {
+    "RC1_overtight_lower_0p66576": "REFUSED: Lower bound target 4161/6250 not met: beta_lb >= 0.665752978472",
+    "RC2_overtight_upper_0p834219": "REFUSED: Upper bound target 834219/1000000 violated: beta_ub = 159674907021983/191406250000000",
+    "RC3_invalid_r0_eq4": "REFUSED: Eq (4) uniform threshold inequality failed",
+    "RC4_invalid_c2_eq13": "REFUSED: Eq (13) quadratic moment majorization (b_k, c_k) failed",
+    "RC5_inflated_p_lo_0p0040": "REFUSED: p lower bound 1/250 failed: p_lb >= 0.0038891121",
+    "RC6_bin_weakened_gstar": "REFUSED: Upper bound target 41711/50000 violated: beta_ub = 159674983584483/191406250000000"
+  },
+  "negative_controls_refused": 6,
+  "python_version": "3.9.6",
+  "reference": "[Gu2026]",
+  "runtime_arch": "arm64",
+  "runtime_os": "Darwin",
+  "spec_file": "PROOF.md",
+  "spec_sha256": "f349e5ecca8797024e9c86a01cf78c9de70784d86f182a7a4108e5ed58deab90",
+  "status": "CERTIFIED_PASS",
+  "upper_0p83422_certified_given_gstar": true,
+  "upper_bound_result": {
+    "K0_ub_10d_hi": "0.2733436596",
+    "PG_lb_10d_lo": "0.9999297384",
+    "beta_ub_10d_hi": "0.8342199225",
+    "p_lb_10d_lo": "0.0038891121",
+    "p_ub_10d_hi": "0.0075099728",
+    "saving_10d_lo": "0.0000036775"
+  }
+}

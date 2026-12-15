@@ -1,0 +1,53 @@
+{
+  "bound_0p84408618768656634_certified": true,
+  "constant": "C_13b",
+  "dual_engine_enclosure_match": true,
+  "elapsed_ms": 200,
+  "engine_binary_2e200": {
+    "P_20d_hi": "0.84376095360124491042",
+    "P_20d_lo": "0.84376095360124491041",
+    "Pc_20d_hi": "0.00031694164364815853",
+    "Pc_20d_lo": "0.00031694164364815852",
+    "Pg_20d_hi": "0.00000829244167326167",
+    "Pg_20d_lo": "0.00000829244167301806",
+    "area_17d_enclosure_match": true,
+    "area_20d_hi": "0.84408618768656633062",
+    "area_20d_lo": "0.84408618768656608701",
+    "curv_12d_lo": "0.000000497838",
+    "engine": "binary_2e200",
+    "m0_12d_lo": "0.000018715554",
+    "m1_12d_lo": "0.000134951475",
+    "m2_12d_lo": "0.000230096585"
+  },
+  "engine_decimal_1e60": {
+    "P_20d_hi": "0.84376095360124491042",
+    "P_20d_lo": "0.84376095360124491041",
+    "Pc_20d_hi": "0.00031694164364815853",
+    "Pc_20d_lo": "0.00031694164364815852",
+    "Pg_20d_hi": "0.00000829244167326167",
+    "Pg_20d_lo": "0.00000829244167301806",
+    "area_17d_enclosure_match": true,
+    "area_20d_hi": "0.84408618768656633062",
+    "area_20d_lo": "0.84408618768656608701",
+    "curv_12d_lo": "0.000000497838",
+    "engine": "decimal_1e60",
+    "m0_12d_lo": "0.000018715554",
+    "m1_12d_lo": "0.000134951475",
+    "m2_12d_lo": "0.000230096585"
+  },
+  "negative_controls": {
+    "RC1_overtight_area_target": "REFUSED: Area upper bound 422043093843283/500000000000000 violated: area in [0.84408618768656608701, 0.84408618768656633062]",
+    "RC2_corrupt_c0_chord_lemma": "REFUSED: Chord lemma m0 failed: lo=-0.000575794331",
+    "RC3_corrupt_delta_angle": "REFUSED: Chord lemma m0 failed: lo=-0.001895071177",
+    "RC4_corrupt_b0_chord_endpoint": "REFUSED: Chord lemma m2 failed: lo=-0.001451261880",
+    "RC5_bin_overtight_inside_remainder": "REFUSED: Area upper bound 4220430938432831/5000000000000000 violated: area in [0.84408618768656608701, 0.84408618768656633062]"
+  },
+  "negative_controls_refused": 5,
+  "python_version": "3.9.6",
+  "reference": "[Gu2026]",
+  "runtime_arch": "arm64",
+  "runtime_os": "Darwin",
+  "spec_file": "PROOF.md",
+  "spec_sha256": "c015ffcd32ad5a9f87cb185afed95e2c0ad8a2817298b6a79b05330145acb4fd",
+  "status": "CERTIFIED_PASS"
+}
