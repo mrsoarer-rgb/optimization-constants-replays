@@ -1,0 +1,199 @@
+{
+  "constant": "C_41b",
+  "target_reference": "[Feng2026c41b]",
+  "upstream": {
+    "repo": "kelvinfkr/tao-41b-certificate-20261207",
+    "commit": "237c34ed515e207e493229b6fddb73ced33b8e88",
+    "cert_sha256": "cc179d49653ac993bc1944e60be07d4f4db36f1ce9dc0401ccb70b11d3b36f0f",
+    "tree_gz_sha256": "b6972820a028f5452f2e9698aa75654c0c91068a5fe85989aaccc5a0382dda66",
+    "tree_raw_sha256": "e79d0a90ad2ed2181318eddd3bb5cc9b5e2a0b983fde0560033de098c54408d9",
+    "author_verifier_code_read_or_run": false
+  },
+  "environment": {
+    "platform": "Linux",
+    "machine": "x86_64",
+    "python_version": "3.14.4"
+  },
+  "ast_zero_float_audit": {
+    "float_consts": 0,
+    "float_names": 0,
+    "div_ops": 0,
+    "banned_imports": [],
+    "pass": true
+  },
+  "side_conditions": {
+    "T": "4317/2500",
+    "pythagorean_705_992_1217_exact": true,
+    "strip_margin_T_minus_1_over_sin": "197/352500",
+    "strip_margin_T_minus_1_over_cos": "309991/620000",
+    "margin_T_sq_minus_2": "6136489/6250000",
+    "x2_left_margin": "1679/30000",
+    "x2_right_margin": "1679/30000",
+    "x34_left_margin": "807617/9127500",
+    "x34_right_margin": "142703/6085000",
+    "lemma2_lemma3_root_coverage_exact": true
+  },
+  "tree_partition_audit": {
+    "n_nodes": 5829579,
+    "n_leaves": 2914790,
+    "max_total_depth": 73,
+    "max_coord_depth": [
+      12,
+      11,
+      10,
+      11,
+      10,
+      13,
+      12
+    ],
+    "trailing_bytes": 0,
+    "exact_7d_dyadic_measure_equals_1": true
+  },
+  "engines": {
+    "engine1_c99_u256_ie": {
+      "engine": "c99_u256_ie_zero_gmp",
+      "T_num": 4317,
+      "T_den": 2500,
+      "T_fp_floor": "1.726799999999999999",
+      "n_nodes": 5829579,
+      "n_leaves": 2914790,
+      "closed_by_u_fat_ie": 555426,
+      "closed_by_u_tan": 2359364,
+      "failed_leaves": 0,
+      "first_failed_leaf": 0,
+      "worst_leaf_1based": 1484444,
+      "worst_upper_bound_dec": "1.726799998779953504",
+      "pass": true,
+      "compile_cmd": [
+        "gcc",
+        "-O3",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fopenmp",
+        "c41b_u256_ie.c"
+      ],
+      "source_sha256": "0361cb28fda1881b534fcb966b46c3957a28a79fc10f778ef3dcd83f1a6991f2",
+      "selftest_passed": true
+    },
+    "engine2_gmp_mpq_recursive_split": {
+      "engine": "c99_gmp_mpq_recursive_split",
+      "T_num": 4317,
+      "T_den": 2500,
+      "n_nodes": 5829579,
+      "n_leaves": 2914790,
+      "closed_by_u_fat_split": 555426,
+      "closed_by_u_tan": 2359364,
+      "failed_leaves": 0,
+      "worst_leaf_1based": 1484444,
+      "worst_exact_num": "18867362116310272871117967306732033064662819589099568864759050847298497412592681676352094660097018064013038183278132680313769031342674387450351777937152727",
+      "worst_exact_den": "10926199982418777429845911777567833407330210985760757672788896288345676454118224807206740780716977351512930544793638622372763495143418667628499478511616000",
+      "worst_dec18_floor": "1.726799998779953504",
+      "pass": true,
+      "compile_cmd": [
+        "gcc",
+        "-O3",
+        "-std=c99",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-fopenmp",
+        "c41b_gmp_split.c",
+        "-lgmp"
+      ],
+      "source_sha256": "3978ba2a69f8fdf7df9a302d2d05da73fc55a1c1e36fcebba8d1e1666802c9b7"
+    }
+  },
+  "pure_python_exact_spot_audit": {
+    "worst_leaf_1based": 1484444,
+    "worst_exact_numerator": "18867362116310272871117967306732033064662819589099568864759050847298497412592681676352094660097018064013038183278132680313769031342674387450351777937152727",
+    "worst_exact_denominator": "10926199982418777429845911777567833407330210985760757672788896288345676454118224807206740780716977351512930544793638622372763495143418667628499478511616000",
+    "worst_dec18_floor": "1.726799998779953504",
+    "margin_below_T_dec18_floor": "0.000000001220046495",
+    "spots_checked": 11,
+    "all_strictly_below_T": true,
+    "spots": [
+      {
+        "leaf_1based": 1,
+        "method": "u_fat_split",
+        "exact_dec18_floor": "1.461107392682254201",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 27015,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.726703450667597688",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 250000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.726665685879833754",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 500000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.723874261232178032",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 1000000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.696465237048634019",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 1265494,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.720985335234845441",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 1484444,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.726799998779953504",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 1500000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.726747219990806537",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 2000000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.724358758731654662",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 2500000,
+        "method": "u_tan",
+        "exact_dec18_floor": "1.715439251770383004",
+        "strictly_below_T": true
+      },
+      {
+        "leaf_1based": 2914790,
+        "method": "u_fat_split",
+        "exact_dec18_floor": "1.476527825440402653",
+        "strictly_below_T": true
+      }
+    ]
+  },
+  "negative_controls": {
+    "nc1_tighten_T_coarse_rejected": true,
+    "nc2_tighten_T_razor_rejected": true,
+    "nc3_truncated_tree_rejected": true,
+    "nc4_collapsed_root_rejected": true,
+    "nc5_corrupted_split_dim_rejected": true,
+    "nc6_dropped_corridor_rejected": true,
+    "nc7_corridor_type_and_angle_rejected": true,
+    "nc8_bitflip_sha256_rejected": true,
+    "all_rejected": true,
+    "passed_count": 8,
+    "total_count": 8
+  },
+  "verdict": "VERIFIED_EXACT_ZERO_FLOAT"
+}
