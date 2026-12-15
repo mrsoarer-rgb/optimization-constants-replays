@@ -1,0 +1,69 @@
+{
+  "constant": "C_15b",
+  "bound_replayed": "> 0.46652562338232* (5831570292279/12500000000000) [Du2026-15b]",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.14.4"
+  },
+  "data_sha256": {
+    "cert_exact.json": "3cbe966f57efe26e9a82a154313f8c664fb41b4067830cb2693a3ef20236c98f"
+  },
+  "expected_sha256_match": true,
+  "verification": {
+    "script_length": 34,
+    "base_factors_exact": 15655155793920,
+    "coarse_word_counts_verified": {
+      "2": 7,
+      "3": 15,
+      "4": 31,
+      "5": 63,
+      "6": 127
+    },
+    "target_bound_exact": "5831570292279/12500000000000",
+    "engine_A_binary_2p320": {
+      "b_product": 15655155793920,
+      "alpha_red_lo_32d": "0.46652562338232663495181771450381",
+      "alpha_red_hi_32d": "0.46652562338232663495181771450382",
+      "alpha_unred_lo_32d": "0.46652562338232663495181771450381",
+      "alpha_unred_hi_32d": "0.46652562338232663495181771450382"
+    },
+    "engine_B_decimal_10p96": {
+      "b_product": 15655155793920,
+      "alpha_red_lo_32d": "0.46652562338232663495181771450381",
+      "alpha_red_hi_32d": "0.46652562338232663495181771450382",
+      "alpha_unred_lo_32d": "0.46652562338232663495181771450381",
+      "alpha_unred_hi_32d": "0.46652562338232663495181771450382"
+    },
+    "engines_overlap_exact": true,
+    "baseline_OAI2026_7step": {
+      "b": 288,
+      "alpha_lo_32d": "0.46610155489847185217707094220524",
+      "alpha_hi_32d": "0.46610155489847185217707094220525"
+    }
+  },
+  "negative_controls": [
+    {
+      "control": "flipped_step0_sign",
+      "refused": true,
+      "detail": "Engine A reduced lower bound does not strictly exceed 5831570292279/12500000000000"
+    },
+    {
+      "control": "tampered_base_factors",
+      "refused": true,
+      "detail": "base_factors 15655155793921 != exact product 15655155793920"
+    },
+    {
+      "control": "invalid_step_size_1",
+      "refused": true,
+      "detail": "Invalid step 1"
+    },
+    {
+      "control": "inflated_bound_plus_1e-14",
+      "refused": true,
+      "detail": "Engine A reduced lower bound does not strictly exceed 46652562338233/100000000000000"
+    }
+  ],
+  "all_negative_controls_refused": true,
+  "elapsed_sec": 0.035
+}

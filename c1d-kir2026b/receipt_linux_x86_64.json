@@ -1,0 +1,71 @@
+{
+  "constant": "C_1d",
+  "bound_replayed": "1.333333333441* (1000000000081/750000000000) [Kir2026b]",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.14.4"
+  },
+  "data_sha256": {
+    "transfer.json.gz": "e8f93e4f0a639f1a6f271c434c92337529b91befbcf8b3d1cee9e89390a1f210",
+    "tomar_header.json": "731167e8c8e8236e8fd611fb93341dce31c44076e3c89527c69e9c47940c6987",
+    "tomar_part000_sha256_in_transfer": "fcab49afcbbfce900a814dd97828755bf3546645740d0d251f37f5171f79e30b"
+  },
+  "expected_sha256_match": true,
+  "verification": {
+    "engine_A_decimal_10p24": {
+      "engine": "decimal_10p24_zero_float",
+      "M_exact": "1000000000081/750000000000",
+      "delta_exact": "243/4000000000324",
+      "primary_boxes_covered": 256,
+      "current_boxes_covered": 800,
+      "older_boxes_covered": 1600,
+      "excluded_primary_arcs_verified": 122,
+      "surviving_primary_arcs_verified": 134,
+      "frequency_box_pairs_verified": 107200,
+      "exact_1600_fallbacks_needed": 52,
+      "min_c4_lo_6d": "250396e-6",
+      "min_c5_lo_6d": "414372e-6",
+      "min_excluded_margin_positive": true
+    },
+    "engine_B_binary_2p80": {
+      "engine": "binary_2p80_zero_float",
+      "M_exact": "1000000000081/750000000000",
+      "delta_exact": "243/4000000000324",
+      "primary_boxes_covered": 256,
+      "current_boxes_covered": 800,
+      "older_boxes_covered": 1600,
+      "excluded_primary_arcs_verified": 122,
+      "surviving_primary_arcs_verified": 134,
+      "frequency_box_pairs_verified": 107200,
+      "exact_1600_fallbacks_needed": 52,
+      "min_c4_lo_6d": "250396e-6",
+      "min_c5_lo_6d": "414372e-6",
+      "min_excluded_margin_positive": true
+    }
+  },
+  "negative_controls": [
+    {
+      "control": "shrunk_primary_box_coverage",
+      "refused": true,
+      "detail": "primary[0]: x-coverage failed"
+    },
+    {
+      "control": "negated_excluded_arc_normal",
+      "refused": true,
+      "detail": "Excluded primary arc 67 sub 0: bathtub inequality failed"
+    },
+    {
+      "control": "tampered_K_too_small",
+      "refused": true,
+      "detail": "Non-positive determinant factor at (0,0): c4=0, c5=0"
+    },
+    {
+      "control": "inflated_M_plus_1e-6",
+      "refused": true,
+      "detail": "Mass-removal inequality failed at (0,0)"
+    }
+  ],
+  "all_negative_controls_refused": true,
+  "elapsed_sec": 41.244
+}

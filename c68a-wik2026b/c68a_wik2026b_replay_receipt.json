@@ -1,0 +1,52 @@
+{
+  "constant": "C_68a",
+  "direction": "lower",
+  "target_reference": "[Wik2026b]",
+  "target_doi": "10.5281/zenodo.24636468",
+  "target_arxiv": "arXiv:2611.39110v1",
+  "certificate_file": "certificate_c052755.json",
+  "certificate_sha256": "4a68ced13518ed0e7d758662cf876880a501f0ec9ee70010c541624686ccb51b",
+  "c99_sweep_source": "c68a_sweep_u128.c",
+  "c99_sweep_sha256": "2dc02b2c4085fa8bf94be9c019d337b994882603dd863ad4a4008545b909ec69",
+  "claimed_bound_exact": "10551/20000",
+  "claimed_bound_decimal": "0.52755",
+  "radial_atoms_count": 27,
+  "kernel_atoms_count": 749,
+  "ast_zero_float_audit": {
+    "float_literals": 0,
+    "banned_calls": 0,
+    "banned_imports": 0,
+    "clean": true
+  },
+  "geometry_and_tails": {
+    "gamma_R_lo_sci": "+8.7522711378e-3",
+    "gamma_R_hi_sci": "+8.7522711378e-3",
+    "nu_hat_1462_hi_sci": "+2.85229e-39",
+    "kA_tail_start": 2495779,
+    "kB_tail_start": 2230322,
+    "tailB_lhs_lo_sci": "+1.0113133e-16",
+    "tailB_rhs_hi_sci": "+1.0113069e-16"
+  },
+  "finite_verification": {
+    "low_deg_0_1461_exact_minA_rel_e12": 28482,
+    "low_deg_0_1461_exact_minA_k": 0,
+    "low_deg_0_1461_exact_minB_rel_e12": 28479,
+    "low_deg_0_1461_exact_minB_k": 31,
+    "c99_u128_checked_A": 2494317,
+    "c99_u128_checked_B": 2228861,
+    "c99_u128_minA_rel_e15": 28480609,
+    "c99_u128_minA_k": 187022,
+    "c99_u128_minB_rel_e15": 28460795,
+    "c99_u128_minB_k": 7235
+  },
+  "red_controls": {
+    "red1_larger_c_052756": true,
+    "red2_weights_down_1e-7_c99_A": true,
+    "red3_weights_up_1e-7_c99_B": true,
+    "red4_dropped_kernel_atom": true,
+    "red5_degraded_gamma_R_tail_B": true
+  },
+  "scope_note": "Certifies all quantitative inequalities of Theorem 5.1 / Section 6 of arXiv:2611.39110v1 (radial weights, beta_c(t_i), Lemma 6.1 gamma_R, all 749 kernel atoms on 0<=k<=1461, point-by-point zero-float u128 check of all degrees through k_A-1=2,495,778 and k_B=2,230,322, and both analytic tails) in 100% zero-float arithmetic; relies on Theorems 1.2, 4.6, 5.1, and Lemma 6.1 from arXiv:2611.39110v1.",
+  "elapsed_ms": 3719,
+  "status": "CERTIFIED_CLEAN_ROOM_REPLAY_PASS"
+}
