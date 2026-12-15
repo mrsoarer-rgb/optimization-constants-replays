@@ -1,0 +1,306 @@
+{
+  "all_pass": true,
+  "as2026_positive_control": {
+    "F_at_6.901257401": [
+      "1.00000000004",
+      "1.00000000007"
+    ],
+    "F_at_6.901257402": [
+      "0.99999999991",
+      "0.99999999995"
+    ],
+    "ok": true
+  },
+  "ast_audit": [
+    0,
+    0,
+    0
+  ],
+  "claim": "C_24 <= 683885/100000 = 6.83885 (< 68389/10000 = 6.8389)",
+  "constant": "C_24a",
+  "elapsed_ms": 20279,
+  "paper_basename": "komlos_weighted_epigraph_lift.tex",
+  "paper_sha256": "2323dde9dc5b07da756dd64669954d808b8a69f097496fbf87850108d6dd41e2",
+  "primary_68389": {
+    "cross_overlap": true,
+    "route_a_int180_simpson_17knot": {
+      "E1D_ub": "0.0000577051",
+      "I_main": [
+        "1.6228255373",
+        "1.6228255374"
+      ],
+      "Za": [
+        "5.5010694834",
+        "5.5010694836"
+      ],
+      "checks": {
+        "C_gt_6": true,
+        "a_pos": true,
+        "alpha_minus_pos": true,
+        "coth_pi_lt_lambda": true,
+        "exp_cutoff_sound": true,
+        "h_gauss_minus_E1D_ge_2": true,
+        "knot_partition_valid": true,
+        "lemma31_pointwise_9pts": true,
+        "nine_a_le_half_pi": true
+      },
+      "e_2pi": [
+        "535.4916555247",
+        "535.4916555248"
+      ],
+      "h_gauss": [
+        "2.0000652024",
+        "2.0000652026"
+      ],
+      "max_f4_ub": "0.006663",
+      "net_margin_lo": "0.0000074973",
+      "ok": true
+    },
+    "route_b_dec36_trap_10knot_6blk": {
+      "E1D_ub": "0.0000564570",
+      "I_main": [
+        "1.6228249944",
+        "1.6228255381"
+      ],
+      "Za": [
+        "5.5010676934",
+        "5.5010694843"
+      ],
+      "e_2pi": [
+        "535.4916555247",
+        "535.4916555248"
+      ],
+      "global_max_f2_ub": "0.03650",
+      "h_gauss": [
+        "2.0000645331",
+        "2.0000658542"
+      ],
+      "net_margin_lo": "0.0000080761",
+      "ok": true,
+      "s_blocks": [
+        {
+          "I_main_hi": "0.294958162",
+          "I_main_lo": "0.294958043",
+          "Za_half_hi": "0.498752808",
+          "Za_half_lo": "0.498752613",
+          "interval": "[0.0, 0.5]",
+          "max_abs_f2_ub": "0.03650"
+        },
+        {
+          "I_main_hi": "0.290453292",
+          "I_main_lo": "0.290453178",
+          "Za_half_hi": "0.491336554",
+          "Za_half_lo": "0.491336368",
+          "interval": "[0.5, 1.0]",
+          "max_abs_f2_ub": "0.03568"
+        },
+        {
+          "I_main_hi": "0.281644470",
+          "I_main_lo": "0.281644366",
+          "Za_half_hi": "0.476833236",
+          "Za_half_lo": "0.476833066",
+          "interval": "[1.0, 1.5]",
+          "max_abs_f2_ub": "0.03329"
+        },
+        {
+          "I_main_hi": "0.268919146",
+          "I_main_lo": "0.268919057",
+          "Za_half_hi": "0.455877002",
+          "Za_half_lo": "0.455876855",
+          "interval": "[1.5, 2.0]",
+          "max_abs_f2_ub": "0.02949"
+        },
+        {
+          "I_main_hi": "0.252823898",
+          "I_main_lo": "0.252823826",
+          "Za_half_hi": "0.429360975",
+          "Za_half_lo": "0.429360857",
+          "interval": "[2.0, 2.5]",
+          "max_abs_f2_ub": "0.02454"
+        },
+        {
+          "I_main_hi": "0.234026573",
+          "I_main_lo": "0.234026521",
+          "Za_half_hi": "0.398374171",
+          "Za_half_lo": "0.398374085",
+          "interval": "[2.5, 3.0]",
+          "max_abs_f2_ub": "0.01880"
+        }
+      ],
+      "u_blocks": [
+        {
+          "E1D_block_ub": "5.29E-14",
+          "interval": "[0, 1]"
+        },
+        {
+          "E1D_block_ub": "2.48819776E-8",
+          "interval": "[1, 2]"
+        },
+        {
+          "E1D_block_ub": "0.0000021791490454",
+          "interval": "[2, 3]"
+        },
+        {
+          "E1D_block_ub": "0.0000156771562529",
+          "interval": "[3, 4]"
+        },
+        {
+          "E1D_block_ub": "0.0000280712791760",
+          "interval": "[4, 5]"
+        },
+        {
+          "E1D_block_ub": "0.0000105044415083",
+          "interval": "[5, 6]"
+        }
+      ]
+    }
+  },
+  "red_controls": {
+    "rc1_paper_neg_ctrl_6838": true,
+    "rc2_razor_tight_68388": true,
+    "rc3_weak_a_001_fails": true,
+    "rc4_a_violates_9a_le_pi2": true,
+    "rc5_lambda_lt_coth_pi": true,
+    "rc6_C_le_6_rejected": true,
+    "rc7_corrupt_knot_partition": true
+  },
+  "red_controls_rejected": "7/7",
+  "reference": "Eri24a2026",
+  "scope_note": "Independently certifies all numerical enclosures of Theorem 1.3 and Theorem 1.5 (both C = 683885/100000 and C = 68389/10000 at a = 3/100, lambda = 1004/1000), Lemma 3.1 pointwise cosine-transform enclosure at 9 grid points, all 6 blocks of Table 2, and the [AS2026] a=0 root control via two completely independent zero-float interval engines (180-bit int Simpson/17-knot vs 55-digit Decimal Trapezoidal/10-knot). Inherits the continuous measure-theoretic epigraph lift (Theorem 1.1 / Lemma 2.2) and Fourier ODE (Theorem 1.2 / [AS2026] Lemma 2.7) proved analytically in the paper.",
+  "sharp_683885": {
+    "cross_overlap": true,
+    "route_a_int180_simpson_17knot": {
+      "E1D_ub": "0.0000577028",
+      "I_main": [
+        "1.6228272296",
+        "1.6228272298"
+      ],
+      "Za": [
+        "5.5010694834",
+        "5.5010694836"
+      ],
+      "checks": {
+        "C_gt_6": true,
+        "a_pos": true,
+        "alpha_minus_pos": true,
+        "coth_pi_lt_lambda": true,
+        "exp_cutoff_sound": true,
+        "h_gauss_minus_E1D_ge_2": true,
+        "knot_partition_valid": true,
+        "lemma31_pointwise_9pts": true,
+        "nine_a_le_half_pi": true
+      },
+      "e_2pi": [
+        "535.4916555247",
+        "535.4916555248"
+      ],
+      "h_gauss": [
+        "2.0000591398",
+        "2.0000591401"
+      ],
+      "max_f4_ub": "0.006664",
+      "net_margin_lo": "0.0000014371",
+      "ok": true
+    },
+    "route_b_dec36_trap_10knot_6blk": {
+      "E1D_ub": "0.0000564547",
+      "I_main": [
+        "1.6228266867",
+        "1.6228272305"
+      ],
+      "Za": [
+        "5.5010676934",
+        "5.5010694843"
+      ],
+      "e_2pi": [
+        "535.4916555247",
+        "535.4916555248"
+      ],
+      "global_max_f2_ub": "0.03650",
+      "h_gauss": [
+        "2.0000584705",
+        "2.0000597917"
+      ],
+      "net_margin_lo": "0.0000020159",
+      "ok": true,
+      "s_blocks": [
+        {
+          "I_main_hi": "0.294958828",
+          "I_main_lo": "0.294958709",
+          "Za_half_hi": "0.498752808",
+          "Za_half_lo": "0.498752613",
+          "interval": "[0.0, 0.5]",
+          "max_abs_f2_ub": "0.03650"
+        },
+        {
+          "I_main_hi": "0.290453882",
+          "I_main_lo": "0.290453768",
+          "Za_half_hi": "0.491336554",
+          "Za_half_lo": "0.491336368",
+          "interval": "[0.5, 1.0]",
+          "max_abs_f2_ub": "0.03568"
+        },
+        {
+          "I_main_hi": "0.281644915",
+          "I_main_lo": "0.281644812",
+          "Za_half_hi": "0.476833236",
+          "Za_half_lo": "0.476833066",
+          "interval": "[1.0, 1.5]",
+          "max_abs_f2_ub": "0.03329"
+        },
+        {
+          "I_main_hi": "0.268919391",
+          "I_main_lo": "0.268919301",
+          "Za_half_hi": "0.455877002",
+          "Za_half_lo": "0.455876855",
+          "interval": "[1.5, 2.0]",
+          "max_abs_f2_ub": "0.02949"
+        },
+        {
+          "I_main_hi": "0.252823902",
+          "I_main_lo": "0.252823830",
+          "Za_half_hi": "0.429360975",
+          "Za_half_lo": "0.429360857",
+          "interval": "[2.0, 2.5]",
+          "max_abs_f2_ub": "0.02454"
+        },
+        {
+          "I_main_hi": "0.234026316",
+          "I_main_lo": "0.234026263",
+          "Za_half_hi": "0.398374171",
+          "Za_half_lo": "0.398374085",
+          "interval": "[2.5, 3.0]",
+          "max_abs_f2_ub": "0.01880"
+        }
+      ],
+      "u_blocks": [
+        {
+          "E1D_block_ub": "5.29E-14",
+          "interval": "[0, 1]"
+        },
+        {
+          "E1D_block_ub": "2.48797177E-8",
+          "interval": "[1, 2]"
+        },
+        {
+          "E1D_block_ub": "0.0000021790132108",
+          "interval": "[2, 3]"
+        },
+        {
+          "E1D_block_ub": "0.0000156764169363",
+          "interval": "[3, 4]"
+        },
+        {
+          "E1D_block_ub": "0.0000280702205486",
+          "interval": "[4, 5]"
+        },
+        {
+          "E1D_block_ub": "0.0000105041057965",
+          "interval": "[5, 6]"
+        }
+      ]
+    }
+  },
+  "upstream_commit": "lluiseriksson/komlos-weighted-epigraph-lift@d91e0f5182e06ea9d68df4b13f83fc22ffa31c04",
+  "verifier_basename": "replay_c24a_eri24a2026.py"
+}
