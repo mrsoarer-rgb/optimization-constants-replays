@@ -1,0 +1,58 @@
+{
+  "constant": "C_57c",
+  "direction": "upper",
+  "target_reference": "[GuptaC57c2026]",
+  "target_commit": "c13db8494d1f931d83b3d579ddd547f5b7e48d00",
+  "certificate_file": "certificate/candidate.json",
+  "certificate_sha256": "3381a057e7956bfc7a781e640ea082cb759083dd9caaab1152572cf28217dc28",
+  "w2026_control_sha256": "c02b146324a950d6d864c6e94eee6068dcdadc2473cfa820ef35ddde8fbafbf9",
+  "claimed_bound_exact": "6562680045/10000000000",
+  "claimed_bound_decimal": "0.6562680045",
+  "primary_result": {
+    "pass": true,
+    "e_ok": true,
+    "e_boxes": 10,
+    "J_lo": "-0.004803526740979648087542325939",
+    "J_hi": "-0.004803526740979636644350949641",
+    "eps_hi": [
+      "1.60976206e-12",
+      "1.10305903e-12",
+      "1.331180437e-12",
+      "2.810969297e-13",
+      "1.535371488e-13"
+    ],
+    "eps_c99_cells": [
+      625,
+      193,
+      364,
+      182,
+      128
+    ],
+    "two_sum_eps_hi": "8.957271211e-12",
+    "ratio_lo": "0.6562680041855447872733",
+    "ratio_hi": "0.6562680041875042466101",
+    "cap_ok": true,
+    "inrad_ok": true,
+    "inrad_info": {
+      "boxes": 2767,
+      "max_depth": 68,
+      "counts": {
+        "outside_sector": 83,
+        "outside_circle": 44,
+        "slit1": 122,
+        "slit2": 273,
+        "arc": 862
+      }
+    }
+  },
+  "w2026_positive_control_ratio_hi": "0.6562680124977900118739",
+  "red_controls": {
+    "red1_tighter_target_0656268004": true,
+    "red2_w2026_fails_new_target": true,
+    "red3_crossing_arc_exact_bernstein": true,
+    "red4_dropped_arc5_inradius": true
+  },
+  "scope_note": "Independently certifies (E1)-(E2) in exact rational Bernstein arithmetic, (C1) J in 150-bit (45-digit) mpmath.iv custom Taylor-model arithmetic, (C2) eps_1..eps_5 via a portable zero-dependency ISO C99 outward-rounded IEEE-754 interval Taylor engine (volatile scalar ops + 1-ULP nextafter outward rounding, -ffp-contract=off, Fraction-verified input enclosures) cross-checked at 15 sample points against 45-digit mpmath.iv, (C3) rho(D) <= 1+5e-10 via exact/mpmath.iv dyadic cover, and (C4) final ratio < 0.6562680045. Relies on [W2026] Lemmas 7.1-7.2 (8.1-8.2).",
+  "elapsed_s": 36.79,
+  "status": "CERTIFIED_CLEAN_ROOM_REPLAY_PASS"
+}
