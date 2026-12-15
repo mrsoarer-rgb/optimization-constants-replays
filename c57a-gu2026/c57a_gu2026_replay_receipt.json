@@ -1,0 +1,127 @@
+{
+  "constant": "C_57a",
+  "bound_type": "upper",
+  "claim": "B < 0.47185675",
+  "upstream_ref": "[Gu2026]",
+  "upstream_repo": "FireflySentinel/optimization-constants-llm-experiment",
+  "upstream_commit": "93d0b95156ebb653abf58e8f7fa80616efc75eb7",
+  "upstream_spec_file": "bloch-constant/PROOF.md",
+  "upstream_spec_sha256": "dfd1e81f462094a175bfc7d4f5b7d430affafb4775903ce778aea5d00f667579",
+  "author_verifier_read_or_run": false,
+  "verifier_script": "replay_c57a_gu2026.py",
+  "interval_precision_dps": 55,
+  "primary": {
+    "pass": true,
+    "paper_log_k_ok": true,
+    "t": "3/400",
+    "target": "1887427/4000000",
+    "A_iv": "[0.4718616534526818, 0.4718616534526818]",
+    "a_t_iv": "[0.750055375933, 0.750055375933]",
+    "b_t_iv": "[0.500036917289, 0.500036917289]",
+    "L_op_ub": "1.00754250704",
+    "u1_iv": "[1.115298748416, 1.115298748416]",
+    "v1_iv": "[1.264572161043, 1.264572161043]",
+    "u2_iv": "[1.335500764789, 1.335500764789]",
+    "v2_iv": "[1.367779298383, 1.367779298383]",
+    "c1_iv": "[0.0381491466808, 0.0381774261684]",
+    "c2_iv": "[0.000950848787918, 0.00100652629637]",
+    "q1_plus_q2_iv": "[0.0004570634286403, 0.0004575426182389]",
+    "W1_poly": "0.0737004350034768",
+    "W2_poly": "0.0337073029160463",
+    "WR_poly": "0.023950606506031",
+    "W_iv": "[0.5007403534104, 0.5007452235515]",
+    "X0_iv": "[0.2176715585612, 0.2176715585612]",
+    "E0_iv": "[0.0867385424261, 0.0867385424261]",
+    "X_lb": "0.21762800452",
+    "b_err_ub": "0.0001155778654",
+    "log_k_ub": "-1.0399734142055e-5",
+    "B_ub": "0.471856746242451",
+    "margin_to_target": "3.7575491e-9",
+    "max_g_trunc": "9.8475737e-7",
+    "edge_meta": {
+      "W1": {
+        "n_edges": 22,
+        "n_sub": 176,
+        "max_logz0": "0.68017285",
+        "max_D": "0.18217111",
+        "max_P_l1": "0.79993363",
+        "max_Pp_l1": "0.14238387"
+      },
+      "W2": {
+        "n_edges": 22,
+        "n_sub": 176,
+        "max_logz0": "0.51840106",
+        "max_D": "0.18587761",
+        "max_P_l1": "0.63237802",
+        "max_Pp_l1": "0.12878914"
+      },
+      "WR": {
+        "n_edges": 4,
+        "n_sub": 32,
+        "max_logz0": "0.51840106",
+        "max_D": "0.18217111",
+        "max_P_l1": "0.63237802",
+        "max_Pp_l1": "0.12878914"
+      }
+    },
+    "vertices": {
+      "P": {
+        "mult": 3,
+        "N_deg": 240,
+        "X0": "[0.1032548365451, 0.1032548365451]",
+        "E0": "[0.05161925769108, 0.05161925769108]"
+      },
+      "Q": {
+        "mult": 3,
+        "N_deg": 64,
+        "X0": "[0.0562636154903, 0.0562636154903]",
+        "E0": "[0.02029552837191, 0.02029552837191]"
+      },
+      "E_5": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.02204015190065, 0.02204015190065]",
+        "E0": "[0.00693489550472, 0.00693489550472]"
+      },
+      "E_7": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.01695656237435, 0.01695656237435]",
+        "E0": "[0.002103958917891, 0.002103958917891]"
+      },
+      "E_9": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.006534541114387, 0.006534541114387]",
+        "E0": "[0.002151448915294, 0.002151448915294]"
+      },
+      "E_11": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.005384927124642, 0.005384927124642]",
+        "E0": "[0.001256799054771, 0.001256799054771]"
+      },
+      "Q_5": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.005084838740408, 0.005084838740408]",
+        "E0": "[0.001843541309333, 0.001843541309333]"
+      },
+      "Q_7": {
+        "mult": 6,
+        "N_deg": 64,
+        "X0": "[0.002152085271307, 0.002152085271307]",
+        "E0": "[0.0005331126611004, 0.0005331126611004]"
+      }
+    }
+  },
+  "red_controls": {
+    "red1_tighter_target_047185670_refused": true,
+    "red2_overlarge_t_1_over_50_refused": true,
+    "red3_omit_vertex_P_refused": true,
+    "red4_flipped_q_sign_refused": true
+  },
+  "all_red_controls_passed": true,
+  "honest_scope_note": "Independently certifies every finite numerical inequality, Stirling Gamma enclosure for A, strip axis coordinates, Laurent series Fourier coefficients c_1,c_2 and tail bounds, all 48 degree-64 geodesic edge integrals and strip tails for W, local vertex derivative bounds, and all 8 vertex disk classes (42 disks, m=0..96) for X_0, E_0, log k, and B < A*exp(log k) < 0.47185675 in 185-bit mpmath.iv interval arithmetic with zero shared author code. Inherits the analytic triangulation/quasiconformal straightening framework of [Zha2026] (Lemmas 2.5, 3.1, Prop. 3.2) and Ahlfors-Bers (Theorems 5, 6) as proven in PROOF.md Sections 2-6.",
+  "elapsed_seconds": 50.96
+}
