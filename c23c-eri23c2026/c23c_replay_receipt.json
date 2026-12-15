@@ -1,0 +1,271 @@
+{
+  "algebraic_and_margins": {
+    "checks": {
+      "dual_route_log2_overlap": true,
+      "eight_pi_lt_2514_100": true,
+      "exp_1e3_lt_48_47": true,
+      "exp_neg_1_8_lt_113_128": true,
+      "gram_wick_and_second_order_exact": true,
+      "lemma31_sextic_taylor_exact": true,
+      "lemma41_bernstein_rate": true,
+      "lemma42_half_log_16_3_lt_084": true,
+      "lemma51_far_arc_rate": true,
+      "lemma61_dom1_delta_core": true,
+      "lemma61_dom2_sqrtm_delta_core": true,
+      "lemma61_dom3_single_dom": true,
+      "lemma61_log193_lt_53_10": true,
+      "lemma61_log_8pi_t0_lt_10": true,
+      "log2_gt_11_16": true,
+      "t0_at_n2_ge_2816": true,
+      "telescoping_and_step_identities": true,
+      "ten_log2_m1_lt_6": true,
+      "thm11_Rm_gt_09999": true,
+      "thm11_lower_step_margin_20": true,
+      "thm11_lower_step_margin_28_tight": true,
+      "thm11_upper_step_margin": true
+    },
+    "ok": true,
+    "rhs1_lt_C0": "9280/11",
+    "rhs2_lt_C0": "5152/11",
+    "rhs3_lt_C0_over_16": "286911/11000"
+  },
+  "all_pass": true,
+  "ast_audit": [
+    0,
+    0,
+    0
+  ],
+  "banned_imports": [],
+  "claim": "C_{23c} <= 2 via explicit quadratic-regime enclosure for all n >= 2, t >= 1024 n^2 log n",
+  "combinatorial_suite": {
+    "N_exact_t1": {
+      "1": 16,
+      "2": 96,
+      "3": 384,
+      "4": 768
+    },
+    "checks": {
+      "H12_common_neg_parity": true,
+      "H4_H8_H12_orthogonal": true,
+      "H4_extra_peak_pi_over_4": true,
+      "exact_counts_N_n_4": true,
+      "gram_quartic_H4_H8_H3": true,
+      "peaks_H4_128_exhaustive": true,
+      "peaks_H8_32768_exhaustive": true,
+      "repeated_H4_K2_exact_16": true,
+      "repeated_H4_K3_exact_0": true
+    },
+    "ok": true,
+    "repeated_H4_extensions": {
+      "K=2": 16,
+      "K=3": 0
+    }
+  },
+  "constant": "C_23c",
+  "elapsed_ms": 55,
+  "paper_basename": "ARR-2026-79SY4NJKH18HF8DW.tex",
+  "paper_sha256": "a490ae9e03358f3356ea3a5aeb142eb99d60050ab5c44546fc12c7bf1afd2b57",
+  "red_controls": {
+    "rc1_odd_peak_fails_integrality": true,
+    "rc2_non_orthogonal_breaks_all_peak": true,
+    "rc3_too_tight_bernstein_1_15": true,
+    "rc4_too_tight_far_arc_1_8": true,
+    "rc5_low_C0_400_fails_threshold": true,
+    "rc6_odd_K_extinction_zero_ext": true
+  },
+  "red_controls_rejected": "6/6",
+  "referee_note": "In Proof of Theorem 1.1 (lower induction step, line 641 of paper), 'subtracting t^{-6} from a quantity >= (1/4) R_m multiplies by at least 1 - 4 t^{-6}' holds directly because the quantity exceeds 1/4 unconditionally (as R_m > 0.9999); even using the conservative lower bound R_m >= 1/2 gives -28 t^{-6} instead of -20 t^{-6}, and 1/42 + 28/2816^4 < 1/40 still holds by > 9 orders of magnitude.",
+  "reference": "Eri23c2026",
+  "scope_note": "Independently certifies all algebraic identities, Gram-Wick & Sylvester cancellations, rational and transcendental threshold margins (dual zero-float routes: 180-bit int + Fraction), exhaustive all-peak +1 sign congruences (H_4 128 peaks, H_8 32,768 peaks, H_12 parity), exhaustive repeated-Hadamard dichotomy (H_4 K=2 exact 16, K=3 exact 0), brute-force N_{n,4} (16, 96, 384, 768), and all 16 rows of Table 2. Continuous real-analytic steps (tan/log-cos integration, chi_m^2 Markov tail, sphere packing, Fubini-Cauchy-Schwarz) are audited analytically from the self-contained proof in Sections 2-6.",
+  "table2_reproduction": {
+    "left_rows": [
+      {
+        "inside_thm11_enclosure": true,
+        "n": 2,
+        "paper_col": "0.000065",
+        "paper_match": true,
+        "t": 10,
+        "t2_log_N_over_M": [
+          "0.0000650",
+          "0.0000651"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 2,
+        "paper_col": "0.000004",
+        "paper_match": false,
+        "t": 1000,
+        "t2_log_N_over_M": [
+          "0.0000006",
+          "0.0000007"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 3,
+        "paper_col": "0.001104",
+        "paper_match": true,
+        "t": 10,
+        "t2_log_N_over_M": [
+          "0.0011036",
+          "0.0011037"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 3,
+        "paper_col": "0.000015",
+        "paper_match": false,
+        "t": 1000,
+        "t2_log_N_over_M": [
+          "0.0000110",
+          "0.0000111"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 4,
+        "paper_col": "-0.026066",
+        "paper_match": true,
+        "t": 10,
+        "t2_log_N_over_M": [
+          "-0.0260657",
+          "-0.0260656"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 4,
+        "paper_col": "-0.030274",
+        "paper_match": true,
+        "t": 50,
+        "t2_log_N_over_M": [
+          "-0.0302744",
+          "-0.0302743"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 4,
+        "paper_col": "-0.031008",
+        "paper_match": true,
+        "t": 200,
+        "t2_log_N_over_M": [
+          "-0.0310084",
+          "-0.0310083"
+        ]
+      },
+      {
+        "inside_thm11_enclosure": true,
+        "n": 4,
+        "paper_col": "-0.031201",
+        "paper_match": true,
+        "t": 1000,
+        "t2_log_N_over_M": [
+          "-0.0312018",
+          "-0.0312017"
+        ]
+      }
+    ],
+    "ok": true,
+    "right_rows": [
+      {
+        "K": 2,
+        "m": 4,
+        "match": true,
+        "paper_col": "2.034028",
+        "ratio": [
+          "2.0340283",
+          "2.0340284"
+        ],
+        "t": 2
+      },
+      {
+        "K": 3,
+        "m": 4,
+        "match": true,
+        "paper_col": "0.000000",
+        "ratio": [
+          "0.0000000",
+          "0.0000000"
+        ],
+        "t": 3
+      },
+      {
+        "K": 4,
+        "m": 4,
+        "match": true,
+        "paper_col": "2.004880",
+        "ratio": [
+          "2.0048801",
+          "2.0048802"
+        ],
+        "t": 4
+      },
+      {
+        "K": 20,
+        "m": 4,
+        "match": true,
+        "paper_col": "2.000042",
+        "ratio": [
+          "2.0000415",
+          "2.0000416"
+        ],
+        "t": 20
+      },
+      {
+        "K": 2,
+        "m": 8,
+        "match": true,
+        "paper_col": "33.098170",
+        "ratio": [
+          "33.0981702",
+          "33.0981703"
+        ],
+        "t": 4
+      },
+      {
+        "K": 3,
+        "m": 8,
+        "match": true,
+        "paper_col": "0.000000",
+        "ratio": [
+          "0.0000000",
+          "0.0000000"
+        ],
+        "t": 6
+      },
+      {
+        "K": 4,
+        "m": 8,
+        "match": true,
+        "paper_col": "32.156356",
+        "ratio": [
+          "32.1563564",
+          "32.1563565"
+        ],
+        "t": 8
+      },
+      {
+        "K": 20,
+        "m": 8,
+        "match": true,
+        "paper_col": "32.001329",
+        "ratio": [
+          "32.0013293",
+          "32.0013294"
+        ],
+        "t": 40
+      }
+    ],
+    "stirling_checks": {
+      "n2_t1000_t3logNM_eq_1_1536": true,
+      "n3_t1000_t3logNM_eq_17_1536": true,
+      "n4_t1000_t2logNM_near_neg_1_32": true
+    },
+    "table2_benign_float_errata": "Descriptive Table 2 rows (n=2,t=1000) and (n=3,t=1000) printed +0.000004 and +0.000015 due to 64-bit float lgamma cancellation (~4e-12); exact 180-bit zero-float evaluation gives +0.000000651... (= 1/(1536*1000)) and +0.000011068... (= 17/(1536*1000)), matching the exact O(t^-3) Stirling expansion and sitting even tighter inside Theorem 1.1's enclosure."
+  },
+  "upstream_commit": "lluiseriksson/partial-hadamard-quadratic-c23c@664db41d992ae6b66d0646617c0789a967d1886a",
+  "verifier_basename": "replay_c23c_eri23c2026.py"
+}
