@@ -1,0 +1,106 @@
+{
+  "all_pass": true,
+  "c99_engine_basename": "c22a_gu_quad.c",
+  "c99_engine_sha256": "bc333cb02204f0f018b8a14d7aad2e8c18279b29c6ddcb400e9f7b095cf95fbb",
+  "c99_zero_float_audit": {
+    "double_kw": 0,
+    "float_kw": 0,
+    "math_h": 0
+  },
+  "claim": "C_{22a} < 8.568893 (asymptotic tight knot constant upper bound)",
+  "constant": "C_22a",
+  "elapsed_ms": 9603,
+  "part1_exact_bernstein": {
+    "B0_right_pos": {
+      "boxes": 1,
+      "ok": true
+    },
+    "BU_cert": {
+      "boxes": 11,
+      "max_depth": 9,
+      "ok": true
+    },
+    "E_degree": [
+      120,
+      16
+    ],
+    "E_pos": {
+      "boxes": 53,
+      "max_depth": 13,
+      "ok": true
+    },
+    "G_pos": {
+      "boxes": 2,
+      "ok": true
+    },
+    "U0_left_all_pos": true,
+    "U0_right_33pos_14neg": true,
+    "exact_div_1_minus_u": true,
+    "ok": true,
+    "p_pos": {
+      "boxes": 10,
+      "max_depth": 9,
+      "ok": true
+    }
+  },
+  "part2a_exact_volume": {
+    "V_hi_str": "2.61886842996697003913",
+    "V_lo_str": "2.61886842996697003912",
+    "V_lt_paper_V_plus": true,
+    "V_pi1_exact": "101371086546800062424/13929931640625",
+    "V_pi2_exact": "-9265634938414643/4000000000",
+    "pi_routes_overlap": true
+  },
+  "part2b_c99_int128_quad": {
+    "paper_cross_mul_12_Vplus4_lt_target4_Hminus3": true,
+    "route_a_144_88": {
+      "H_hi_str": "0.471316243586597",
+      "H_lo_str": "0.471316243586043",
+      "H_raw_hi": 543390632701505926,
+      "H_raw_lo": 543390632700868413,
+      "Nu": 1132,
+      "Nw": 556,
+      "m": 88,
+      "n": 144,
+      "unique_floors": 0,
+      "wu_ok": 1,
+      "ww_ok": 1
+    },
+    "route_a_ok": true,
+    "route_b_96_56_prime_nodes": {
+      "H_hi_str": "0.471316240496758",
+      "H_lo_str": "0.471316240496245",
+      "H_raw_hi": 543390629139164619,
+      "H_raw_lo": 543390629138573375,
+      "Nu": 853,
+      "Nw": 373,
+      "m": 56,
+      "n": 96,
+      "unique_floors": 0,
+      "wu_ok": 1,
+      "ww_ok": 1
+    },
+    "route_b_ok": true
+  },
+  "proof_doc_basename": "PROOF_gu22a.md",
+  "proof_doc_sha256": "78b4c7faddfa007ed2171f999a2a6ab6a1a6cc857535f81e5158f3655a71e66f",
+  "python_ast_audit": [
+    0,
+    0,
+    0
+  ],
+  "python_banned_imports": [],
+  "red_controls": {
+    "rc1_tighten_target_8568892": true,
+    "rc2_corrupt_g0_fails_ratio": true,
+    "rc3_corrupt_y00_fails_E_pos": true,
+    "rc4_corrupt_U0_sign_pattern": true,
+    "rc5_corrupt_P_fails_ratio": true,
+    "rc6_under_resolved_P_32_20": true
+  },
+  "red_controls_rejected": "6/6",
+  "reference": "Gu2026",
+  "scope_note": "Independently certifies Section 3-4 polynomial constructions, exact (1-u)|K division, all Section 4.1 Bernstein positivity/unique-maximum constraints (G>0, p>0, E>0, (B,U), U(u,0) 33+/14- sign pattern, B(u,0)>0 on [1/2,1]), exact closed-form volume V < V_+, and two independent zero-float C99 __int128 Clenshaw-Curtis helicity lower bounds ((144,88) on 1132x556 matching H > H_-, plus independent (96,56) on prime 853x373), both satisfying 12 V^4 < 8.568893^4 H^3 in exact integer arithmetic. Inherits the analytic flux-tube realization and Shumakovitch braid-crossing theorem in Section 2.",
+  "upstream_commit": "FireflySentinel/optimization-constants-llm-experiment@a94acafd7bdd3b01971a4a340e88b0e388a61f01",
+  "verifier_basename": "replay_c22a_gu2026.py"
+}
