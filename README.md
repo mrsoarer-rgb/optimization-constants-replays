@@ -19,6 +19,17 @@ Each subdirectory is self-contained, reads only the pinned upstream data certifi
 | `c3b-eri3b2026/` | $C_{3b}$ | `[Eri3b2026]` | Zero-float pure-$\mathbb{Z}$ HNF + difference-injective closure + Matúš cuts replay (`1002539/550576`, `6/6` red controls) |
 | `c15b-du2026/` | $C_{15b}$ | `[Du2026-15b]` | Zero-float 34-step completion recurrence dual-engine replay (`> 0.46652562338232`, `4/4` red controls) |
 | `c1d-kir2026b/` | $C_{1d}$ | `[Kir2026b]` | Zero-float dual-engine transfer-box and 107,200 surviving-pairs replay (`1.333333333441`, `4/4` red controls) |
+| `c24a-eri24a2026/` | $C_{24a}$ | `[Eri24a2026]` | Zero-float dual-route algebraic/rational/combinatorial replay (`6.83885`, `6.8389`) |
+| `c1a-du2026/` | $C_{1a}$ | `[Du2026-1a]` | Triple-engine bit-for-bit replay ($N=2^{23}$ C99 NTT + Vulkan GPU NTT + GMP Kronecker + ARM64, `6/6` red controls) |
+| `c22a-gu2026/` | $C_{22a}$ | `[Gu2026]` | Zero-float Python Bernstein + ISO C99 `__int128` helicity quadrature (`< 8.568893`, `6/6` red controls) |
+| `c57a-gu2026/` | $C_{57a}$ | `[Gu2026]` | Clean-room 185-bit `mpmath.iv` + Kronecker $L^2$ residual Bloch upper bound (`< 0.47185675`, `4/4` red controls) |
+| `c81a-du2026-up/` | $C_{81a}$ | `[Du2026-81a]` | Zero-float 320-bit Python + ISO C99 Q60 Brun upper bound (`< 2.270966`, 219 majorants / 119 EBV panels, `6/6` red controls) |
+| `c23c-eri23c2026/` | $C_{23c}$ | `[Eri23c2026]` | Zero-float dual-route algebraic, parity, exhaustive peak & Table 2 audit (`<= 2`, `6/6` red controls) |
+| `c17a-gu2026/` | $C_{17a}$ | `[Gu2026]` | Zero-float dual-engine ($10^{90}$ / $2^{300}$) diagonal Ramsey recursion (`< 3.4270852`, 77 rows / 45,312 log audits, `5/5` red controls) |
+| `c13b-gu2026/` | $C_{13b}$ | `[Gu2026]` | Zero-float dual-engine ($10^{60}$ / $2^{200}$) degree-24 Taylor-Jet Lebesgue universal cover (`< 0.84408618768656634`, `5/5` red controls) |
+| `c12a-gu2026/` | $C_{12a}$ | `[Gu2026]` | Zero-float dual-engine ($10^{60}$ / $2^{200}$) BHH TSP upper (`< 0.83422`) and lower (`> 0.66575`) bounds (`6/6` red controls) |
+| `c57c-gupta2026/` | $C_{57c}$ | `[GuptaC57c2026]` | Clean-room exact `Fraction` Bernstein + 150-bit `mpmath.iv` + C99 outward-rounded interval univalent Bloch upper bound (`< 0.6562680045`, `4/4` red controls) |
+| `c41b-feng2026/` | $C_{41b}$ | `[Feng2026c41b]` | Dual orthogonal zero-float C99 (`u256` inclusion–exclusion + GMP `mpq_t` convex splitting) across 2,914,790 boxes (`<= 4317/2500`, `8/8` red controls) |
 
 ## Standalone Certificate Branches
 
